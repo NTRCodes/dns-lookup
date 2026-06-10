@@ -18,7 +18,7 @@ A command-line DNS reconnaissance tool written in Python. Queries multiple DNS r
 
 ## Example Output
 
-```
+```text
 --------------------------------------------------
   DNS Lookup Tool
 --------------------------------------------------
@@ -59,7 +59,7 @@ Domain: github.com
 
 ```bash
 # Clone the repository
-git clone https://github.com/nigelross/dns-lookup.git
+git clone https://github.com/NTRCodes/dns-lookup.git
 cd dns-lookup
 
 # Create and activate a virtual environment
@@ -89,7 +89,7 @@ Enter domain: example.com
 ## Tech Stack
 
 | Tool | Purpose |
-|---|---|
+| --- | --- |
 | Python 3.10+ | Core language |
 | [dnspython](https://www.dnspython.org/) | DNS query library |
 
